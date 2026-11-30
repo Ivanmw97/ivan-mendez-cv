@@ -2,9 +2,33 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ivanmendez.dev/#website",
+      url: "https://ivanmendez.dev/",
+      name: "Iván Méndez",
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ivanmendez.dev/#person",
+      name: "Iván Méndez",
+      url: "https://ivanmendez.dev/",
+      jobTitle: "Mobile Engineer",
+      knowsAbout: ["Android", "Kotlin", "iOS", "Swift", "Flutter"],
+      sameAs: [
+        "https://github.com/Ivanmw97",
+        "https://www.linkedin.com/in/ivanmw97/",
+      ],
+    },
+  ],
+};
 ---
 
-<Layout>
+<Layout jsonLd={jsonLd}>
   <Header introAnimation />
 
   <!-- HERO -->

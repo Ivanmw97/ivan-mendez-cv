@@ -6,8 +6,6 @@ tags: ["flutter", "mobile", "startup", "developer", "product"]
 lang: "es"
 ---
 
-# Delyo: Publicando Mi Primera App en Google Play
-
 Delyo es más que una simple app para mí.  
 Es el primer producto móvil que he **llevado hasta producción**, publicado en Google Play, y pronto estará en la App Store.
 

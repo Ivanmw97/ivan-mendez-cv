@@ -6,8 +6,6 @@ tags: ["architecture", "monorepo", "kotlin", "typescript", "cross-platform"]
 lang: "es"
 ---
 
-# KompKit: Diseñando un Kit de Utilidades Cross-Platform como Monorepo
-
 KompKit no empezó como una app.
 Empezó como un **problema que seguía resolviendo una y otra vez**.
 

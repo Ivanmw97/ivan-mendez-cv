@@ -18,7 +18,39 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { Content, remarkPluginFrontmatter } = await post.render();
+const { Content } = await post.render();
+
+const lang = post.data.lang;
+const isEs = lang === "es";
+
+// Las dos versiones de un artículo comparten slug salvo el sufijo "-es"
+const baseSlug = post.slug.replace(/-es$/, "");
+const slugs = new Set((await getCollection("blog")).map((p) => p.slug));
+const alternates =
+  slugs.has(baseSlug) && slugs.has(`${baseSlug}-es`)
+    ? [
+        { hreflang: "en", path: `/blog/${baseSlug}` },
+        { hreflang: "es", path: `/blog/${baseSlug}-es` },
+        { hreflang: "x-default", path: `/blog/${baseSlug}` },
+      ]
+    : [];
+
+const url = new URL(`/blog/${post.slug}`, Astro.site).href;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.date.toISOString().slice(0, 10),
+  inLanguage: lang,
+  mainEntityOfPage: url,
+  author: {
+    "@type": "Person",
+    "@id": "https://ivanmendez.dev/#person",
+    name: "Iván Méndez",
+    url: "https://ivanmendez.dev/",
+  },
+};
 
 // Calculate read time based on content (average 200 words per minute)
 const calculateReadTime = (content: string): number => {
@@ -30,17 +62,22 @@ const calculateReadTime = (content: string): number => {
 const readTime = post.body ? calculateReadTime(post.body) : 3;
 
 const formatDate = (date: Date) => {
-  return new Intl.DateTimeFormat("en-US", {
+  return new Intl.DateTimeFormat(isEs ? "es-ES" : "en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",
+    timeZone: "UTC",
   }).format(date);
 };
 ---
 
 <Layout
-  title={`${post.data.title} - Ivan Mendez`}
+  title={`${post.data.title} | Iván Méndez`}
   description={post.data.description}
+  lang={lang}
+  type="article"
+  alternates={alternates}
+  jsonLd={jsonLd}
 >
   <Header />
 
@@ -60,7 +97,7 @@ const formatDate = (date: Date) => {
         >
           <path d="M19 12H5M12 19l-7-7 7-7"></path>
         </svg>
-        Back to Blog
+        {isEs ? "Volver al blog" : "Back to Blog"}
       </a>
 
       <header class="post-header">
@@ -73,7 +110,7 @@ const formatDate = (date: Date) => {
           <span class="post-separator">•</span>
           <time class="post-date">{formatDate(post.data.date)}</time>
           <span class="post-separator">•</span>
-          <span class="post-read-time">{readTime} min read</span>
+          <span class="post-read-time">{readTime} {isEs ? "min de lectura" : "min read"}</span>
         </div>
       </header>
 
@@ -166,10 +203,6 @@ const formatDate = (date: Date) => {
     margin-bottom: 1.25rem;
     line-height: 1.25;
     letter-spacing: -0.02em;
-  }
-
-  .prose :global(h1) {
-    display: none;
   }
 
   .prose :global(h2) {

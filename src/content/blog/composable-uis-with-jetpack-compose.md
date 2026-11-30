@@ -6,8 +6,6 @@ tags: ["android", "kotlin", "jetpack-compose", "mobile-development"]
 lang: "en"
 ---
 
-# Composable UIs with Jetpack Compose
-
 Modern Android development has shifted from XML-based layouts to **Jetpack Compose**, a declarative UI toolkit that makes building user interfaces faster and more intuitive.
 
 ## Why Compose Changes Everything

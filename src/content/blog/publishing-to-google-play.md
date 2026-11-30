@@ -6,8 +6,6 @@ tags: ["android", "google-play", "mobile", "publishing", "developer"]
 lang: "en"
 ---
 
-# Publishing Your First App to Google Play: What They Don't Tell You
-
 You've built your app. It works. You're ready to share it with the world.
 
 Then you open the Google Play Console and realize... **it's not that simple**.

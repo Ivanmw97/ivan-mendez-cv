@@ -6,8 +6,6 @@ tags: ["lifestyle", "developer", "productivity", "mindset"]
 lang: "en"
 ---
 
-# Balancing Code and Life as a Developer
-
 As developers, we spend countless hours solving problems, fixing bugs, and chasing deadlines. It’s easy to forget that creativity and focus are not infinite — they need time and space to recharge.
 
 ## The Myth of Constant Hustle

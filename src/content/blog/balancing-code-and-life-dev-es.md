@@ -6,8 +6,6 @@ tags: ["lifestyle", "developer", "productivity", "mindset"]
 lang: "es"
 ---
 
-# Equilibrando Código y Vida como Desarrollador
-
 Como desarrolladores, pasamos incontables horas resolviendo problemas, arreglando bugs y persiguiendo deadlines. Es fácil olvidar que la creatividad y el enfoque no son infinitos — necesitan tiempo y espacio para recargarse.
 
 ## El Mito del Hustle Constante

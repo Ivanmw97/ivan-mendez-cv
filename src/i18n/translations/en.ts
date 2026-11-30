@@ -86,7 +86,7 @@ export default {
       period: "Apr. 2025 - Mar. 2026",
       location: "Las Palmas de Gran Canaria, Spain",
       achievements: [
-        "Built and published DelYo, a cross-platform Flutter app on Google Play with 6 languages and an offline-first architecture (Hive, Provider)",
+        "Built and published DelYo, a cross-platform Flutter app on Google Play with 6 languages and an offline-first architecture (Hive, Riverpod)",
         "Created and maintain KompKit, a monorepo with identical APIs across TypeScript, Kotlin and Dart",
         "Dedicated this period to continuous learning and personal product development"
       ]
@@ -141,8 +141,8 @@ export default {
     {
       title: "DelYo - Padel Match Tracker",
       description: "Track your padel journey with simplicity and privacy. A cross-platform Flutter app supporting 6 languages, offline-first architecture, and clean Material Design interface for recording matches, managing players, and viewing statistics.",
-      technologies: ["Flutter", "Dart", "Hive", "Provider", "Material Design", "Internationalization"],
-      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419"
+      technologies: ["Flutter", "Dart", "Hive", "Riverpod", "Material Design", "Internationalization"],
+      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo"
     },
     {
       title: "KompKit",

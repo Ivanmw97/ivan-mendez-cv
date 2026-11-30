@@ -2,8 +2,11 @@ import binter from '../assets/images/projects/binter/binter-banner.png';
 import canaryfly from '../assets/images/projects/canaryfly/canaryfly-banner.png';
 import cryptotracker from '../assets/images/projects/cryptotracker/CT-banner.webp';
 import delyo from '../assets/images/projects/delyo/delyo-banner-en.webp';
+import delyoEs from '../assets/images/projects/delyo/delyo-banner-es.webp';
 import financialManager from '../assets/images/projects/financial-manager/financial-manager.webp';
 import kompkit from '../assets/images/projects/kompkit/kompkit.jpeg';
+import worklog from '../assets/images/projects/worklog/worklog-banner-en.webp';
+import worklogEs from '../assets/images/projects/worklog/worklog-banner-es.webp';
 
 /**
  * Project images live in src/assets so Astro processes them at build time:
@@ -15,8 +18,11 @@ export const PROJECT_IMAGES = {
   canaryfly,
   cryptotracker,
   delyo,
+  delyoEs,
   financialManager,
-  kompkit
+  kompkit,
+  worklog,
+  worklogEs
 } as const;
 
 export type ProjectImageKey = keyof typeof PROJECT_IMAGES;

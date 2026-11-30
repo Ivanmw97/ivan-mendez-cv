@@ -49,12 +49,25 @@ const projectsData: { en: ProjectEntry[]; es: ProjectEntry[] } = {
     {
       label: "MOBILE APP",
       title: "DelYo - Padel Match Tracker",
-      description:
-        "Track your padel journey with simplicity and privacy. A cross-platform Flutter app supporting 6 languages, offline-first architecture, and clean Material Design interface for recording matches, managing players, and viewing statistics.",
-      techStack: ["Flutter", "Dart", "Hive", "Provider"],
-      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419",
+      description: "Log a padel match in a few taps and see your form, your streaks and who you play best with. My own Flutter app: no account, no ads, works offline and is available in 6 languages.",
+      techStack: ["Flutter", "Dart", "Hive", "Riverpod"],
+      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo",
+      ctaText: "Learn more",
+      ctaLink: "https://www.modulumstudio.com/delyo",
       imageUrl: getProjectImage("delyo"),
-      imageAlt: "DelYo Padel Match Tracker Mobile App",
+      imageBackground: "#192f29",
+      imageAlt: "DelYo padel match tracker: home and players screens",
+    },
+    {
+      label: "MACOS APP · IN DEVELOPMENT",
+      title: "Worklog - Hours from your Git commits",
+      description: "A native macOS app that reads your local Git repositories and drafts your hours from your commits. You review the draft, then export a report or pro forma invoice as PDF, or the data as CSV. The analysis happens on your Mac, without uploading code.",
+      techStack: ["Swift 6", "SwiftUI", "macOS", "Git"],
+      ctaText: "Learn more",
+      ctaLink: "https://www.modulumstudio.com/worklog",
+      imageUrl: getProjectImage("worklog"),
+      imageBackground: "#191a33",
+      imageAlt: "Worklog hours draft window with demo data",
     },
     {
       label: "CROSS-PLATFORM TOOLKIT",
@@ -118,12 +131,25 @@ const projectsData: { en: ProjectEntry[]; es: ProjectEntry[] } = {
     {
       label: "APP MÓVIL",
       title: "DelYo - Seguimiento de Partidos de Pádel",
-      description:
-        "Registra tu trayectoria en pádel con simplicidad y privacidad. Una app Flutter multiplataforma con soporte para 6 idiomas, arquitectura offline-first e interfaz Material Design limpia para registrar partidos, gestionar jugadores y ver estadísticas.",
-      techStack: ["Flutter", "Dart", "Hive", "Provider"],
-      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419",
-      imageUrl: getProjectImage("delyo"),
-      imageAlt: "DelYo App Móvil de Seguimiento de Pádel",
+      description: "Apunta un partido de pádel en pocos toques y consulta tu estado de forma, tus rachas y con quién juegas mejor. Mi propia app en Flutter: sin cuenta, sin anuncios, funciona sin conexión y está en 6 idiomas.",
+      techStack: ["Flutter", "Dart", "Hive", "Riverpod"],
+      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo",
+      ctaText: "Saber más",
+      ctaLink: "https://www.modulumstudio.com/es/delyo",
+      imageUrl: getProjectImage("delyoEs"),
+      imageBackground: "#192f29",
+      imageAlt: "DelYo, seguimiento de partidos de pádel: pantallas de inicio y jugadores",
+    },
+    {
+      label: "APP MACOS · EN DESARROLLO",
+      title: "Worklog - Horas a partir de tus commits",
+      description: "Una app nativa para macOS que lee tus repositorios Git locales y prepara un borrador de tus horas a partir de los commits. Tú lo revisas y exportas un informe o proforma en PDF, o los datos en CSV. El análisis se hace en tu Mac, sin subir código.",
+      techStack: ["Swift 6", "SwiftUI", "macOS", "Git"],
+      ctaText: "Saber más",
+      ctaLink: "https://www.modulumstudio.com/worklog",
+      imageUrl: getProjectImage("worklogEs"),
+      imageBackground: "#191a33",
+      imageAlt: "Ventana del borrador de horas de Worklog con datos de ejemplo",
     },
     {
       label: "KIT MULTIPLATAFORMA",
@@ -164,8 +190,9 @@ const projectsData: { en: ProjectEntry[]; es: ProjectEntry[] } = {
 ---
 
 <Layout
-  title="Projects - Ivan Mendez"
-  description="Selected works and experiments in web and mobile development."
+  title="Projects: Android, iOS and Flutter Apps | Iván Méndez"
+  description="Mobile and web projects by Iván Méndez: the Binter and CanaryFly airline apps, DelYo (padel match tracker), Worklog for macOS and more."
+  descriptionEs="Proyectos móviles y web de Iván Méndez: las apps de Binter y CanaryFly, DelYo (partidos de pádel), Worklog para macOS y más."
 >
   <Header />
 

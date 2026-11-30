@@ -86,7 +86,7 @@ export default {
       period: "Abr. 2025 - Mar. 2026",
       location: "Las Palmas de Gran Canaria, España",
       achievements: [
-        "Desarrollé y publiqué DelYo, app Flutter multiplataforma en Google Play con 6 idiomas y arquitectura offline-first (Hive, Provider)",
+        "Desarrollé y publiqué DelYo, app Flutter multiplataforma en Google Play con 6 idiomas y arquitectura offline-first (Hive, Riverpod)",
         "Creé y mantengo KompKit, un monorepo con APIs idénticas en TypeScript, Kotlin y Dart",
         "Dediqué este periodo a la formación continua y al desarrollo de producto propio"
       ]
@@ -141,8 +141,8 @@ export default {
     {
       title: "DelYo - Seguimiento de Partidos de Pádel",
       description: "Registra tu trayectoria en pádel con simplicidad y privacidad. Una app Flutter multiplataforma con soporte para 6 idiomas, arquitectura offline-first e interfaz Material Design limpia para registrar partidos, gestionar jugadores y ver estadísticas.",
-      technologies: ["Flutter", "Dart", "Hive", "Provider", "Material Design", "Internacionalización"],
-      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419"
+      technologies: ["Flutter", "Dart", "Hive", "Riverpod", "Material Design", "Internacionalización"],
+      playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo"
     },
     {
       title: "KompKit",

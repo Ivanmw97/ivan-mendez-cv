@@ -151,10 +151,10 @@ export default {
       link: "https://github.com/Kompkit/KompKit"
     },
     {
-      title: "Financial Manager",
-      description: "Una aplicación web moderna para gestionar tus finanzas personales, monitorear gastos y controlar tu presupuesto. Construida con Vue 3, TypeScript y Vite para velocidad, simplicidad y escalabilidad. Incluye dashboard con vista en tiempo real, gestión de presupuestos y gráficos visuales con integración de Supabase.",
-      technologies: ["Vue 3", "TypeScript", "Vite", "Pinia", "Supabase", "TailwindCSS"],
-      link: "https://ivanmw97.github.io/financial-manager"
+      title: "Cuadra",
+      description: "Una aplicación web de finanzas personales para llevar cuentas y tarjetas, presupuestos, metas, deudas y gastos fijos, con espacios compartidos para repartir gastos. Construida con Vue 3, TypeScript y Vite, con Firebase para la autenticación y los datos. Funciona como invitado sin cuenta, o con sesión iniciada para guardar tus datos en la nube.",
+      technologies: ["Vue 3", "TypeScript", "Vite", "Pinia", "Firebase", "TailwindCSS"],
+      link: "https://ivanmw97.github.io/cuadra/"
     },
     {
       title: "CryptoTracker",

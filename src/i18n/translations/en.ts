@@ -151,10 +151,10 @@ export default {
       link: "https://github.com/Kompkit/KompKit"
     },
     {
-      title: "Financial Manager",
-      description: "A modern web application to track your personal finances, monitor spending, and stay on top of your budget. Built with Vue 3, TypeScript, and Vite for speed, simplicity, and scalability. Features dashboard with real-time overview, budget management, and visual charts with Supabase integration.",
-      technologies: ["Vue 3", "TypeScript", "Vite", "Pinia", "Supabase", "TailwindCSS"],
-      link: "https://ivanmw97.github.io/financial-manager"
+      title: "Cuadra",
+      description: "A personal finance web app to keep track of accounts and cards, budgets, goals, debts and recurring expenses, with shared spaces to split costs. Built with Vue 3, TypeScript and Vite, using Firebase for authentication and data. Works as a guest with no account, or signed in to keep your data in the cloud.",
+      technologies: ["Vue 3", "TypeScript", "Vite", "Pinia", "Firebase", "TailwindCSS"],
+      link: "https://ivanmw97.github.io/cuadra/"
     },
     {
       title: "CryptoTracker",

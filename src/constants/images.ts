@@ -3,7 +3,7 @@ import canaryfly from '../assets/images/projects/canaryfly/canaryfly-banner.png'
 import cryptotracker from '../assets/images/projects/cryptotracker/CT-banner.webp';
 import delyo from '../assets/images/projects/delyo/delyo-banner-en.webp';
 import delyoEs from '../assets/images/projects/delyo/delyo-banner-es.webp';
-import financialManager from '../assets/images/projects/financial-manager/financial-manager.webp';
+import cuadra from '../assets/images/projects/cuadra/cuadra.webp';
 import kompkit from '../assets/images/projects/kompkit/kompkit.jpeg';
 import worklog from '../assets/images/projects/worklog/worklog-banner-en.webp';
 import worklogEs from '../assets/images/projects/worklog/worklog-banner-es.webp';
@@ -19,7 +19,7 @@ export const PROJECT_IMAGES = {
   cryptotracker,
   delyo,
   delyoEs,
-  financialManager,
+  cuadra,
   kompkit,
   worklog,
   worklogEs

@@ -145,6 +145,12 @@ export default {
       playStoreLink: "https://play.google.com/store/apps/details?id=com.delyo.delyo"
     },
     {
+      title: "Cuadra Mobile",
+      description: "The mobile app for Cuadra, my personal finance project: accounts, debts, savings, budgets and shared spaces to split costs, in light and dark mode. Built with Flutter and Riverpod, it shares Firebase and the data model with the web app, and includes a demo mode with sample data and no account needed.",
+      technologies: ["Flutter", "Dart", "Riverpod", "Firebase"],
+      link: "https://github.com/Ivanmw97/cuadra-app"
+    },
+    {
       title: "KompKit",
       description: "A lightweight cross-platform utility kit providing essential functions for Web (TypeScript), Android (Kotlin), and Flutter (Dart) development. Built as a monorepo with identical APIs across platforms, featuring debounce, email validation, and currency formatting utilities.",
       technologies: ["TypeScript", "Kotlin", "Dart", "Monorepo", "Cross-platform", "Utilities"],
